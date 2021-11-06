@@ -1,0 +1,10 @@
+.next
+node_modules
+npm-debug.log
+.now
+.env
+/.firebase
+/out
+yarn.lock
+.idea
+firebase-debug.log
